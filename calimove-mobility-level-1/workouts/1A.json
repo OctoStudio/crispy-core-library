@@ -1,0 +1,151 @@
+{
+  "id": "1A",
+  "title": "Flow 1A",
+  "blocks": [
+    {
+      "type": "circuit",
+      "rounds": 1,
+      "items": [
+        {
+          "id": "wrist-flexion",
+          "exerciseId": "wrist-flexion",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "elbow-pit-rotations-cc",
+          "exerciseId": "elbow-pit-rotations-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "stick-dislocations",
+          "exerciseId": "stick-dislocations",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "sternum-square",
+          "exerciseId": "sternum-square",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "figure-4-sit-and-switch",
+          "exerciseId": "figure-4-sit-and-switch",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "fibula-rotation",
+          "exerciseId": "fibula-rotation",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "dynamic-deep-squat",
+          "exerciseId": "dynamic-deep-squat",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "sitting-single-leg-raise",
+          "exerciseId": "sitting-single-leg-raise",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "crab-walk-square",
+          "exerciseId": "crab-walk-square",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "eye-circles",
+          "exerciseId": "eye-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

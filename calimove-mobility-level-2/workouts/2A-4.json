@@ -1,0 +1,215 @@
+{
+  "id": "2A-4",
+  "title": "Flow 2A · 4",
+  "blocks": [
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "eye-circles",
+          "exerciseId": "eye-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "wrist-shift-oc",
+          "exerciseId": "wrist-shift-oc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "elbow-side-circles",
+          "exerciseId": "elbow-side-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "easy-bridge-circles",
+          "exerciseId": "easy-bridge-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "back-bridge-push-up",
+          "exerciseId": "back-bridge-push-up",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "archer-squat-flow",
+          "exerciseId": "archer-squat-flow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "fibula-rotation",
+          "exerciseId": "fibula-rotation",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "deep-squat-reach",
+          "exerciseId": "deep-squat-reach",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "sitting-leg-raise",
+          "exerciseId": "sitting-leg-raise",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "knee-stance-flow",
+          "exerciseId": "knee-stance-flow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15
+    }
+  ]
+}

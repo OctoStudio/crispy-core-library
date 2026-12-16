@@ -1,0 +1,425 @@
+{
+  "id": "1B-6",
+  "title": "Flow 1B · 6",
+  "blocks": [
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "wrist-figure-8",
+          "exerciseId": "wrist-figure-8",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "elbow-circles-cc",
+          "exerciseId": "elbow-circles-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "easy-bridge-rocks",
+          "exerciseId": "easy-bridge-rocks",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "torso-rotations",
+          "exerciseId": "torso-rotations",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "frog-rocks",
+          "exerciseId": "frog-rocks",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "standing-knee-circles",
+          "exerciseId": "standing-knee-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "deep-squat-circles",
+          "exerciseId": "deep-squat-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "pancake",
+          "exerciseId": "pancake",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "kneeling-flow",
+          "exerciseId": "kneeling-flow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "lunge-to-kneeling-pistol",
+          "exerciseId": "lunge-to-kneeling-pistol",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "wrist-figure-8-r2",
+          "exerciseId": "wrist-figure-8",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "elbow-circles-cc-r2",
+          "exerciseId": "elbow-circles-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "easy-bridge-rocks-r2",
+          "exerciseId": "easy-bridge-rocks",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "torso-rotations-r2",
+          "exerciseId": "torso-rotations",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "frog-rocks-r2",
+          "exerciseId": "frog-rocks",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "standing-knee-circles-r2",
+          "exerciseId": "standing-knee-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "deep-squat-circles-r2",
+          "exerciseId": "deep-squat-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "pancake-r2",
+          "exerciseId": "pancake",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "kneeling-flow-r2",
+          "exerciseId": "kneeling-flow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "lunge-to-kneeling-pistol-r2",
+          "exerciseId": "lunge-to-kneeling-pistol",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15
+    }
+  ]
+}

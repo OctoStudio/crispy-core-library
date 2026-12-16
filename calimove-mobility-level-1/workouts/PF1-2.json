@@ -1,0 +1,194 @@
+{
+  "id": "PF1-2",
+  "title": "Prep Flow 1 \u00b7 2",
+  "blocks": [
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "quadruped-wrist-circles",
+          "exerciseId": "quadruped-wrist-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "single-wrist-flexion",
+          "exerciseId": "single-wrist-flexion",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "elbow-circles-cc",
+          "exerciseId": "elbow-circles-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "easy-bridge",
+          "exerciseId": "easy-bridge",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "cat-cow",
+          "exerciseId": "cat-cow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "hip-figure-8",
+          "exerciseId": "hip-figure-8",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "crouch-rocks",
+          "exerciseId": "crouch-rocks",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "lunge-knee-rotations",
+          "exerciseId": "lunge-knee-rotations",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "frog-rocks",
+          "exerciseId": "frog-rocks",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 20,
+                "max": 20
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15
+    }
+  ]
+}

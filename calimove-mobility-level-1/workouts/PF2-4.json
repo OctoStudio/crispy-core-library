@@ -1,0 +1,173 @@
+{
+  "id": "PF2-4",
+  "title": "Prep Flow 2 \u00b7 4",
+  "blocks": [
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "elbow-pit-rotations-cc",
+          "exerciseId": "elbow-pit-rotations-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "stick-shoulder-extension",
+          "exerciseId": "stick-shoulder-extension",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "lying-torsion",
+          "exerciseId": "lying-torsion",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "sitting-hip-rotations",
+          "exerciseId": "sitting-hip-rotations",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "fibula-rotation",
+          "exerciseId": "fibula-rotation",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "foot-tilt",
+          "exerciseId": "foot-tilt",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "straddle-sit",
+          "exerciseId": "straddle-sit",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "lunge-and-reach",
+          "exerciseId": "lunge-and-reach",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15
+    }
+  ]
+}

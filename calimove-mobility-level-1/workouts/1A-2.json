@@ -1,0 +1,215 @@
+{
+  "id": "1A-2",
+  "title": "Flow 1A · 2",
+  "blocks": [
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "wrist-flexion",
+          "exerciseId": "wrist-flexion",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "elbow-pit-rotations-cc",
+          "exerciseId": "elbow-pit-rotations-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "stick-dislocations",
+          "exerciseId": "stick-dislocations",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "sternum-square",
+          "exerciseId": "sternum-square",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "figure-4-sit-and-switch",
+          "exerciseId": "figure-4-sit-and-switch",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "fibula-rotation",
+          "exerciseId": "fibula-rotation",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "dynamic-deep-squat",
+          "exerciseId": "dynamic-deep-squat",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "sitting-single-leg-raise",
+          "exerciseId": "sitting-single-leg-raise",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "crab-walk-square",
+          "exerciseId": "crab-walk-square",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "eye-circles",
+          "exerciseId": "eye-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15
+    }
+  ]
+}

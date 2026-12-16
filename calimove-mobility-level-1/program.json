@@ -1,0 +1,169 @@
+{
+  "programId": "calimove-mobility-level-1",
+  "programTitle": "Calimove – Mobility Level 1",
+  "shortDescription": "Joint mobility and flexibility with timed flows: a 4-week preparation phase, then flows 1A to 1D.",
+  "categories": [
+    "mobility",
+    "calisthenics",
+    "beginner"
+  ],
+  "contentVersion": "0.2.0",
+  "phases": [
+    {
+      "id": "P0",
+      "title": "Prep Phase",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "pattern": [
+            "PF1",
+            "REST",
+            "REST",
+            "PF2",
+            "REST",
+            "REST",
+            "PF3"
+          ]
+        },
+        {
+          "weekNumber": 2,
+          "pattern": [
+            "REST",
+            "REST",
+            "PF1-2",
+            "REST",
+            "PF2-2",
+            "REST",
+            "PF3-2"
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "pattern": [
+            "REST",
+            "PF1-3",
+            "PF2-3",
+            "REST",
+            "PF3-3",
+            "PF1-4",
+            "REST"
+          ]
+        },
+        {
+          "weekNumber": 4,
+          "pattern": [
+            "PF2-4",
+            "PF3-4",
+            "REST",
+            "PF1-5",
+            "PF2-5",
+            "PF3-5",
+            "REST"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1",
+      "title": "Level 1",
+      "weeks": [
+        {
+          "weekNumber": 6,
+          "pattern": [
+            "1A",
+            "REST",
+            "1A-2",
+            "REST",
+            "1A-3",
+            "REST",
+            "REST"
+          ]
+        },
+        {
+          "weekNumber": 7,
+          "pattern": [
+            "1B",
+            "REST",
+            "1B-2",
+            "REST",
+            "1B-3",
+            "REST",
+            "REST"
+          ]
+        },
+        {
+          "weekNumber": 8,
+          "pattern": [
+            "1C",
+            "REST",
+            "1C-2",
+            "REST",
+            "1C-3",
+            "REST",
+            "REST"
+          ]
+        },
+        {
+          "weekNumber": 9,
+          "pattern": [
+            "1D",
+            "REST",
+            "1D-2",
+            "REST",
+            "1D-3",
+            "REST",
+            "REST"
+          ]
+        },
+        {
+          "weekNumber": 10,
+          "pattern": [
+            "1A-4",
+            "REST",
+            "1B-4",
+            "REST",
+            "1C-4",
+            "REST",
+            "1D-4"
+          ]
+        },
+        {
+          "weekNumber": 11,
+          "pattern": [
+            "REST",
+            "1A-5",
+            "1B-5",
+            "REST",
+            "1C-5",
+            "1D-5",
+            "REST"
+          ]
+        },
+        {
+          "weekNumber": 12,
+          "pattern": [
+            "1A-6",
+            "1B-6",
+            "1C-6",
+            "REST",
+            "1D-6",
+            "1A-6",
+            "1B-6"
+          ]
+        },
+        {
+          "weekNumber": 13,
+          "pattern": [
+            "1C-6",
+            "REST",
+            "1D-6",
+            "1A-7",
+            "1B-7",
+            "1C-7",
+            "1D-7"
+          ]
+        }
+      ]
+    }
+  ]
+}

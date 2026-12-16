@@ -1,0 +1,151 @@
+{
+  "id": "1C",
+  "title": "Flow 1C",
+  "blocks": [
+    {
+      "type": "circuit",
+      "rounds": 1,
+      "items": [
+        {
+          "id": "quadruped-wrist-circles",
+          "exerciseId": "quadruped-wrist-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "elbow-circles-oc",
+          "exerciseId": "elbow-circles-oc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "passive-hang",
+          "exerciseId": "passive-hang",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "head-bridge",
+          "exerciseId": "head-bridge",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "standing-scale-touches",
+          "exerciseId": "standing-scale-touches",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "lunge-rocks",
+          "exerciseId": "lunge-rocks",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "deep-squat-single-leg-drop",
+          "exerciseId": "deep-squat-single-leg-drop",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "sitting-single-leg-raise",
+          "exerciseId": "sitting-single-leg-raise",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "crab-walk-square",
+          "exerciseId": "crab-walk-square",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "eye-compass",
+          "exerciseId": "eye-compass",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

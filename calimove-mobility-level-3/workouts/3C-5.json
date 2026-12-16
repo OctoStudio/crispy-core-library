@@ -1,0 +1,425 @@
+{
+  "id": "3C-5",
+  "title": "Flow 3C · 5",
+  "blocks": [
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "wrist-flexion",
+          "exerciseId": "wrist-flexion",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "elbow-circles-cc",
+          "exerciseId": "elbow-circles-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "segment-spine-mobilization",
+          "exerciseId": "segment-spine-mobilization",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "crac-pigeon",
+          "exerciseId": "crac-pigeon",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "ktg-lunge",
+          "exerciseId": "ktg-lunge",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "deep-squat-reach",
+          "exerciseId": "deep-squat-reach",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "jefferson-curl",
+          "exerciseId": "jefferson-curl",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "hurdle-to-cross-sit",
+          "exerciseId": "hurdle-to-cross-sit",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "frog-lifts",
+          "exerciseId": "frog-lifts",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "one-arm-scapula-raise",
+          "exerciseId": "one-arm-scapula-raise",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "wrist-flexion-r2",
+          "exerciseId": "wrist-flexion",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "elbow-circles-cc-r2",
+          "exerciseId": "elbow-circles-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "segment-spine-mobilization-r2",
+          "exerciseId": "segment-spine-mobilization",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "crac-pigeon-r2",
+          "exerciseId": "crac-pigeon",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "ktg-lunge-r2",
+          "exerciseId": "ktg-lunge",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "deep-squat-reach-r2",
+          "exerciseId": "deep-squat-reach",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "jefferson-curl-r2",
+          "exerciseId": "jefferson-curl",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "hurdle-to-cross-sit-r2",
+          "exerciseId": "hurdle-to-cross-sit",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "frog-lifts-r2",
+          "exerciseId": "frog-lifts",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15,
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "straight",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "one-arm-scapula-raise-r2",
+          "exerciseId": "one-arm-scapula-raise",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 30,
+                "max": 30
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15
+    }
+  ]
+}

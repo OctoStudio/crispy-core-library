@@ -1,0 +1,151 @@
+{
+  "id": "2A-6",
+  "title": "Flow 2A · 6",
+  "blocks": [
+    {
+      "type": "circuit",
+      "rounds": 1,
+      "items": [
+        {
+          "id": "eye-circles",
+          "exerciseId": "eye-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "wrist-shift-oc",
+          "exerciseId": "wrist-shift-oc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "elbow-side-circles",
+          "exerciseId": "elbow-side-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 100,
+                "max": 100
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "easy-bridge-circles",
+          "exerciseId": "easy-bridge-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "back-bridge-push-up",
+          "exerciseId": "back-bridge-push-up",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "archer-squat-flow",
+          "exerciseId": "archer-squat-flow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "fibula-rotation",
+          "exerciseId": "fibula-rotation",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 100,
+                "max": 100
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "deep-squat-reach",
+          "exerciseId": "deep-squat-reach",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "sitting-leg-raise",
+          "exerciseId": "sitting-leg-raise",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "knee-stance-flow",
+          "exerciseId": "knee-stance-flow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

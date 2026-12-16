@@ -1,0 +1,151 @@
+{
+  "id": "2B-5",
+  "title": "Flow 2B · 5",
+  "blocks": [
+    {
+      "type": "circuit",
+      "rounds": 1,
+      "items": [
+        {
+          "id": "wrist-backside-circles",
+          "exerciseId": "wrist-backside-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "elbow-circles-cc",
+          "exerciseId": "elbow-circles-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "dog-to-pike-reach",
+          "exerciseId": "dog-to-pike-reach",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "spinal-wave",
+          "exerciseId": "spinal-wave",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "figure-4-stand-up-and-switch",
+          "exerciseId": "figure-4-stand-up-and-switch",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "horse-stance",
+          "exerciseId": "horse-stance",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "archer-squat-flow",
+          "exerciseId": "archer-squat-flow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "jefferson-curl",
+          "exerciseId": "jefferson-curl",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "hurdle-to-cross-sit",
+          "exerciseId": "hurdle-to-cross-sit",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "butterfly-to-pike-stand",
+          "exerciseId": "butterfly-to-pike-stand",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "3BD",
+  "title": "Flow 3B+D",
+  "blocks": [
+    {
+      "type": "circuit",
+      "rounds": 1,
+      "items": [
+        {
+          "id": "3d-triangle",
+          "exerciseId": "3d-triangle",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "wrist-backside-circles",
+          "exerciseId": "wrist-backside-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "tea-cup",
+          "exerciseId": "tea-cup",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "back-bridge-walk",
+          "exerciseId": "back-bridge-walk",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "hurdle-sit-switches",
+          "exerciseId": "hurdle-sit-switches",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "horse-stance",
+          "exerciseId": "horse-stance",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "archer-squat-flow",
+          "exerciseId": "archer-squat-flow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "pancake-side-switch",
+          "exerciseId": "pancake-side-switch",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "crab-walk-square",
+          "exerciseId": "crab-walk-square",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "archer-scapula-raise",
+          "exerciseId": "archer-scapula-raise",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "postBlockRestSec": 15
+    },
+    {
+      "type": "circuit",
+      "rounds": 1,
+      "items": [
+        {
+          "id": "wrist-figure-8-b2",
+          "exerciseId": "wrist-figure-8",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "elbow-circles-oc-b2",
+          "exerciseId": "elbow-circles-oc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "lying-stick-dislocations-b2",
+          "exerciseId": "lying-stick-dislocations",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "spinal-wave-b2",
+          "exerciseId": "spinal-wave",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "wide-deep-squat-tilt-b2",
+          "exerciseId": "wide-deep-squat-tilt",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "butterfly-shifts-b2",
+          "exerciseId": "butterfly-shifts",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "overhead-squat-b2",
+          "exerciseId": "overhead-squat",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "advanced-pancake-b2",
+          "exerciseId": "advanced-pancake",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "pistol-walk-b2",
+          "exerciseId": "pistol-walk",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "dancing-dog-b2",
+          "exerciseId": "dancing-dog",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

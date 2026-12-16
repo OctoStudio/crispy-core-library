@@ -1,0 +1,115 @@
+{
+  "programId": "calimove-mobility-level-3",
+  "programTitle": "Calimove – Mobility Level 3",
+  "shortDescription": "Joint mobility and flexibility with timed flows 3A to 3D, over 8 weeks.",
+  "categories": [
+    "mobility",
+    "calisthenics",
+    "advanced"
+  ],
+  "phases": [
+    {
+      "id": "L3",
+      "title": "Level 3",
+      "weeks": [
+        {
+          "weekNumber": 24,
+          "pattern": [
+            "3A",
+            "3A-2",
+            "3A-3",
+            "REST",
+            "REST",
+            "3B",
+            "3B-2"
+          ]
+        },
+        {
+          "weekNumber": 25,
+          "pattern": [
+            "3B-3",
+            "REST",
+            "REST",
+            "3C",
+            "3C-2",
+            "3C-3",
+            "REST"
+          ]
+        },
+        {
+          "weekNumber": 26,
+          "pattern": [
+            "REST",
+            "3D",
+            "3D-2",
+            "3D-3",
+            "REST",
+            "3A-4",
+            "3B-4"
+          ]
+        },
+        {
+          "weekNumber": 27,
+          "pattern": [
+            "3C-4",
+            "3D-4",
+            "REST",
+            "3A-5",
+            "3B-5",
+            "3C-5",
+            "3D-5"
+          ]
+        },
+        {
+          "weekNumber": 28,
+          "pattern": [
+            "REST",
+            "3A-6",
+            "3B-6",
+            "3C-6",
+            "REST",
+            "3D-6",
+            "3A-7"
+          ]
+        },
+        {
+          "weekNumber": 29,
+          "pattern": [
+            "3B-7",
+            "REST",
+            "3C-7",
+            "3D-7",
+            "3A-8",
+            "REST",
+            "3B-8"
+          ]
+        },
+        {
+          "weekNumber": 30,
+          "pattern": [
+            "3C-8",
+            "3D-8",
+            "REST",
+            "3A-9",
+            "3B-9",
+            "REST",
+            "3C-9"
+          ]
+        },
+        {
+          "weekNumber": 31,
+          "pattern": [
+            "3D-9",
+            "3AB",
+            "3BC",
+            "3CD",
+            "3AD",
+            "3BD",
+            "3AC"
+          ]
+        }
+      ]
+    }
+  ],
+  "contentVersion": "0.2.0"
+}

@@ -1,0 +1,115 @@
+{
+  "programId": "calimove-mobility-level-2",
+  "programTitle": "Calimove – Mobility Level 2",
+  "shortDescription": "Joint mobility and flexibility with timed flows 2A to 2D, over 8 weeks.",
+  "categories": [
+    "mobility",
+    "calisthenics",
+    "intermediate"
+  ],
+  "phases": [
+    {
+      "id": "L2",
+      "title": "Level 2",
+      "weeks": [
+        {
+          "weekNumber": 15,
+          "pattern": [
+            "2A",
+            "REST",
+            "2A-2",
+            "REST",
+            "2A-3",
+            "REST",
+            "2B"
+          ]
+        },
+        {
+          "weekNumber": 16,
+          "pattern": [
+            "REST",
+            "2B-2",
+            "REST",
+            "2B-3",
+            "REST",
+            "2C",
+            "REST"
+          ]
+        },
+        {
+          "weekNumber": 17,
+          "pattern": [
+            "2C-2",
+            "REST",
+            "2C-3",
+            "REST",
+            "2D",
+            "REST",
+            "2D-2"
+          ]
+        },
+        {
+          "weekNumber": 18,
+          "pattern": [
+            "REST",
+            "2D-3",
+            "REST",
+            "2A-4",
+            "2B-4",
+            "2C-4",
+            "2D-4"
+          ]
+        },
+        {
+          "weekNumber": 19,
+          "pattern": [
+            "REST",
+            "2A-5",
+            "2B-5",
+            "REST",
+            "2C-5",
+            "2D-5",
+            "REST"
+          ]
+        },
+        {
+          "weekNumber": 20,
+          "pattern": [
+            "2A-6",
+            "2B-5",
+            "2C-5",
+            "2D-5",
+            "REST",
+            "2A-7",
+            "2B-6"
+          ]
+        },
+        {
+          "weekNumber": 21,
+          "pattern": [
+            "2C-6",
+            "2D-6",
+            "REST",
+            "2A-8",
+            "2B-7",
+            "2C-6",
+            "2D-6"
+          ]
+        },
+        {
+          "weekNumber": 22,
+          "pattern": [
+            "2A-9",
+            "2B-8",
+            "2C-7",
+            "2D-7",
+            "2A-10",
+            "2B-8",
+            "2CD"
+          ]
+        }
+      ]
+    }
+  ],
+  "contentVersion": "0.2.0"
+}

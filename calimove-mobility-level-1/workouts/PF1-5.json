@@ -1,0 +1,137 @@
+{
+  "id": "PF1-5",
+  "title": "Prep Flow 1 \u00b7 5",
+  "blocks": [
+    {
+      "type": "circuit",
+      "rounds": 1,
+      "items": [
+        {
+          "id": "quadruped-wrist-circles",
+          "exerciseId": "quadruped-wrist-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "single-wrist-flexion",
+          "exerciseId": "single-wrist-flexion",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "elbow-circles-cc",
+          "exerciseId": "elbow-circles-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "easy-bridge",
+          "exerciseId": "easy-bridge",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "cat-cow",
+          "exerciseId": "cat-cow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "hip-figure-8",
+          "exerciseId": "hip-figure-8",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "crouch-rocks",
+          "exerciseId": "crouch-rocks",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "lunge-knee-rotations",
+          "exerciseId": "lunge-knee-rotations",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "frog-rocks",
+          "exerciseId": "frog-rocks",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

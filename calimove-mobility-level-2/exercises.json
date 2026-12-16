@@ -1,0 +1,434 @@
+{
+  "advanced-pancake": {
+    "description": "A wide-leg sit with a fold and reach, rotating the torso toward each leg.",
+    "tips": [
+      "Hinge from the hips",
+      "Alternate sides"
+    ],
+    "muscles": [
+      "Hamstrings",
+      "Adductors",
+      "Obliques"
+    ],
+    "difficulty": "Advanced"
+  },
+  "archer-squat-flow": {
+    "description": "Flow between a side squat on one leg and low rolling positions, with the other leg extended.",
+    "tips": [
+      "Use your hands for support",
+      "Alternate sides"
+    ],
+    "muscles": [
+      "Hips",
+      "Adductors",
+      "Ankles"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "back-bridge-push-up": {
+    "description": "From a full back bridge, bend and extend the arms to lower and raise the bridge.",
+    "tips": [
+      "Warm up the spine first",
+      "Reduce the range if the lower back pinches"
+    ],
+    "muscles": [
+      "Shoulders",
+      "Spine",
+      "Triceps"
+    ],
+    "difficulty": "Advanced"
+  },
+  "bunny-ears": {
+    "description": "In a deep squat with the hands behind the head, move up and down through a short range.",
+    "tips": [
+      "Keep the elbows open",
+      "Hold a support if needed"
+    ],
+    "muscles": [
+      "Hips",
+      "Thoracic Spine",
+      "Shoulders"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "butterfly-to-pike-stand": {
+    "description": "Flow between a low butterfly-type position and a standing pike.",
+    "tips": [
+      "Bend the knees as needed",
+      "Come up slowly"
+    ],
+    "muscles": [
+      "Hips",
+      "Hamstrings"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "cupboard-wipes": {
+    "description": "Standing, take the arms through large wiping arcs in front of you and overhead.",
+    "tips": [
+      "Keep the ribs down",
+      "Change direction halfway"
+    ],
+    "muscles": [
+      "Shoulders"
+    ],
+    "difficulty": "Beginner"
+  },
+  "deep-squat-reach": {
+    "description": "From a deep squat, place one hand down and reach the other arm up toward the ceiling.",
+    "tips": [
+      "Follow the hand with your eyes",
+      "Alternate arms"
+    ],
+    "muscles": [
+      "Hips",
+      "Thoracic Spine",
+      "Shoulders"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "dog-to-pike-reach": {
+    "description": "Flow from an inverted V into a reach, opening one arm and the torso.",
+    "tips": [
+      "Press through the supporting hand",
+      "Alternate sides"
+    ],
+    "muscles": [
+      "Shoulders",
+      "Spine",
+      "Hamstrings"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "easy-bridge-circles": {
+    "description": "From a tabletop bridge, circle the body and rotate to open one side and then the other.",
+    "tips": [
+      "Move slowly",
+      "Alternate sides"
+    ],
+    "muscles": [
+      "Shoulders",
+      "Spine",
+      "Core"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "elbow-circles-cc": {
+    "description": "On hands and knees, bend and extend the elbows in a circular path while the hands stay planted.",
+    "tips": [
+      "Move slowly",
+      "Shift weight back if it is too intense"
+    ],
+    "muscles": [
+      "Elbows",
+      "Triceps",
+      "Shoulders"
+    ],
+    "difficulty": "Beginner"
+  },
+  "elbow-circles-oc": {
+    "description": "Circle the forearm around the elbow in an open-chain movement, with the hand free.",
+    "tips": [
+      "Move slowly",
+      "Switch arms halfway"
+    ],
+    "muscles": [
+      "Elbows",
+      "Shoulders"
+    ],
+    "difficulty": "Beginner"
+  },
+  "elbow-pit-rotations-oc": {
+    "description": "With the hand free of the floor, rotate the arm so the elbow pit turns in and out.",
+    "tips": [
+      "Move from the shoulder",
+      "Switch arms halfway"
+    ],
+    "muscles": [
+      "Elbows",
+      "Shoulders"
+    ],
+    "difficulty": "Beginner"
+  },
+  "elbow-side-circles": {
+    "description": "Kneeling upright, circle the arm around the elbow out to the side.",
+    "tips": [
+      "Keep the upper arm steady",
+      "Switch arms halfway"
+    ],
+    "muscles": [
+      "Elbows",
+      "Shoulders"
+    ],
+    "difficulty": "Beginner"
+  },
+  "eye-circles": {
+    "description": "Keeping the head still, move the eyes in slow circles.",
+    "tips": [
+      "Breathe normally",
+      "Change direction halfway"
+    ],
+    "muscles": [
+      "Eye Muscles"
+    ],
+    "difficulty": "Beginner"
+  },
+  "fibula-rotation": {
+    "description": "Rotate the lower leg over a relaxed foot to mobilise the ankle and fibula.",
+    "tips": [
+      "Small, precise range",
+      "Switch legs halfway"
+    ],
+    "muscles": [
+      "Ankles",
+      "Lower Leg"
+    ],
+    "difficulty": "Beginner"
+  },
+  "figure-4-stand-up-and-switch": {
+    "description": "From a seated figure 4, come up and switch the legs to the other side.",
+    "tips": [
+      "Use a hand on the floor",
+      "Alternate sides"
+    ],
+    "muscles": [
+      "Hips",
+      "Knees",
+      "Core"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "foot-pull": {
+    "description": "Standing, work the foot and ankle by pulling one foot along the floor and back.",
+    "tips": [
+      "Hold a support if needed",
+      "Switch feet halfway"
+    ],
+    "muscles": [
+      "Feet",
+      "Ankles"
+    ],
+    "difficulty": "Beginner"
+  },
+  "frog-single-lifts": {
+    "description": "Seated with the legs folded in front, lift one side at a time.",
+    "tips": [
+      "Small range is fine",
+      "Alternate sides"
+    ],
+    "muscles": [
+      "Hips"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "hip-figure-8": {
+    "description": "Standing on one leg, draw a figure 8 with the free leg, letting the movement come from the hip.",
+    "tips": [
+      "Hold a support if needed",
+      "Switch legs halfway"
+    ],
+    "muscles": [
+      "Hips",
+      "Glutes"
+    ],
+    "difficulty": "Beginner"
+  },
+  "hip-pendulum-kicks": {
+    "description": "Standing on one leg, swing the other into controlled kicks across and away from the body.",
+    "tips": [
+      "Hold a support if needed",
+      "Switch legs halfway"
+    ],
+    "muscles": [
+      "Hips",
+      "Glutes",
+      "Adductors"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "horse-stance": {
+    "description": "In a wide stance with the toes turned out, lower into a horse squat and rise again.",
+    "tips": [
+      "Knees track over the toes",
+      "Keep the torso upright"
+    ],
+    "muscles": [
+      "Adductors",
+      "Quadriceps",
+      "Glutes"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "hurdle-to-cross-sit": {
+    "description": "Flow between a hurdle sit and a cross-legged sit.",
+    "tips": [
+      "Use your hands to help",
+      "Alternate sides"
+    ],
+    "muscles": [
+      "Hips",
+      "Knees"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "jefferson-curl": {
+    "description": "Standing, roll the spine down one section at a time into a forward fold, then stack back up.",
+    "tips": [
+      "Use no added weight at first",
+      "Skip it with any disc issue"
+    ],
+    "muscles": [
+      "Spine",
+      "Hamstrings"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "knee-stance-flow": {
+    "description": "Flow between squatting, knee-bent and folded standing positions.",
+    "tips": [
+      "Move smoothly",
+      "Keep the range pain-free"
+    ],
+    "muscles": [
+      "Knees",
+      "Hips",
+      "Hamstrings"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "ktg-lunge": {
+    "description": "A lunge flow that drives the front knee forward toward the ground line and shifts back out.",
+    "tips": [
+      "Keep the range pain-free in the knee",
+      "Switch sides halfway"
+    ],
+    "muscles": [
+      "Knees",
+      "Ankles",
+      "Hips"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "lunge-foot-circles": {
+    "description": "From a long lunge, circle the foot and leg to mobilise the ankle and hip.",
+    "tips": [
+      "Keep the hands down for balance",
+      "Switch sides halfway"
+    ],
+    "muscles": [
+      "Ankles",
+      "Hips"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "passive-to-active-hang": {
+    "description": "From a passive hang, draw the shoulders down to an active hang, then release.",
+    "tips": [
+      "Keep the arms straight",
+      "Come down before the grip fails"
+    ],
+    "muscles": [
+      "Shoulders",
+      "Lats",
+      "Forearms"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "pike-sit": {
+    "description": "Sit with legs together and extended, and fold forward toward your feet.",
+    "tips": [
+      "Hinge from the hips",
+      "A slight knee bend is fine"
+    ],
+    "muscles": [
+      "Hamstrings",
+      "Lower Back"
+    ],
+    "difficulty": "Beginner"
+  },
+  "quadruped-wrist-circles": {
+    "description": "On hands and knees, keep your palms planted and circle your bodyweight over your wrists.",
+    "tips": [
+      "Start with small circles",
+      "Change direction halfway"
+    ],
+    "muscles": [
+      "Wrists",
+      "Forearms"
+    ],
+    "difficulty": "Beginner"
+  },
+  "sitting-leg-raise": {
+    "description": "Seated with the legs together, raise them off the floor and lower them under control.",
+    "tips": [
+      "Lean on your hands",
+      "Bend the knees to make it easier"
+    ],
+    "muscles": [
+      "Hip Flexors",
+      "Core",
+      "Quadriceps"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "spinal-wave": {
+    "description": "Standing, send a wave through the spine one section at a time.",
+    "tips": [
+      "Go slowly",
+      "Let the head follow"
+    ],
+    "muscles": [
+      "Spine",
+      "Core"
+    ],
+    "difficulty": "Beginner"
+  },
+  "sternum-square": {
+    "description": "Trace a square with your sternum, moving the upper torso forward, sideways and back.",
+    "tips": [
+      "Keep the hips still",
+      "Change direction halfway"
+    ],
+    "muscles": [
+      "Thoracic Spine",
+      "Core"
+    ],
+    "difficulty": "Beginner"
+  },
+  "wrist-backside-circles": {
+    "description": "On the backs of the hands, circle your bodyweight over the wrists.",
+    "tips": [
+      "Start with very little weight",
+      "Change direction halfway"
+    ],
+    "muscles": [
+      "Wrists",
+      "Forearms"
+    ],
+    "difficulty": "Intermediate"
+  },
+  "wrist-figure-8": {
+    "description": "Draw a smooth figure 8 with the hands, moving through the full range of the wrists.",
+    "tips": [
+      "Move slowly",
+      "Reverse the direction halfway"
+    ],
+    "muscles": [
+      "Wrists",
+      "Forearms"
+    ],
+    "difficulty": "Beginner"
+  },
+  "wrist-shift-oc": {
+    "description": "With the hands loaded in an alternate wrist position, shift your weight from side to side.",
+    "tips": [
+      "Use very little weight at first",
+      "Stop if you feel sharp pain"
+    ],
+    "muscles": [
+      "Wrists",
+      "Forearms"
+    ],
+    "difficulty": "Beginner"
+  }
+}

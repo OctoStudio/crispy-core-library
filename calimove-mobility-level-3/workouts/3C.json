@@ -1,0 +1,152 @@
+{
+  "id": "3C",
+  "title": "Flow 3C",
+  "blocks": [
+    {
+      "type": "circuit",
+      "rounds": 2,
+      "items": [
+        {
+          "id": "wrist-flexion",
+          "exerciseId": "wrist-flexion",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "elbow-circles-cc",
+          "exerciseId": "elbow-circles-cc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "segment-spine-mobilization",
+          "exerciseId": "segment-spine-mobilization",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "crac-pigeon",
+          "exerciseId": "crac-pigeon",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "ktg-lunge",
+          "exerciseId": "ktg-lunge",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "deep-squat-reach",
+          "exerciseId": "deep-squat-reach",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "jefferson-curl",
+          "exerciseId": "jefferson-curl",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "hurdle-to-cross-sit",
+          "exerciseId": "hurdle-to-cross-sit",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "frog-lifts",
+          "exerciseId": "frog-lifts",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "one-arm-scapula-raise",
+          "exerciseId": "one-arm-scapula-raise",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 40,
+                "max": 40
+              }
+            }
+          }
+        }
+      ],
+      "restBetweenRoundsSec": 15
+    }
+  ]
+}

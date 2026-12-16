@@ -1,0 +1,151 @@
+{
+  "id": "2D-5",
+  "title": "Flow 2D · 5",
+  "blocks": [
+    {
+      "type": "circuit",
+      "rounds": 1,
+      "items": [
+        {
+          "id": "wrist-figure-8",
+          "exerciseId": "wrist-figure-8",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "elbow-pit-rotations-oc",
+          "exerciseId": "elbow-pit-rotations-oc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "spinal-wave",
+          "exerciseId": "spinal-wave",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "hip-pendulum-kicks",
+          "exerciseId": "hip-pendulum-kicks",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "butterfly-to-pike-stand",
+          "exerciseId": "butterfly-to-pike-stand",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "lunge-foot-circles",
+          "exerciseId": "lunge-foot-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "pike-sit",
+          "exerciseId": "pike-sit",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "hurdle-to-cross-sit",
+          "exerciseId": "hurdle-to-cross-sit",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 60,
+                "max": 60
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "bunny-ears",
+          "exerciseId": "bunny-ears",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "passive-to-active-hang",
+          "exerciseId": "passive-to-active-hang",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

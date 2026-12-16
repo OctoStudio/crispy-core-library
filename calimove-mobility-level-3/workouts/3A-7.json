@@ -1,0 +1,151 @@
+{
+  "id": "3A-7",
+  "title": "Flow 3A · 7",
+  "blocks": [
+    {
+      "type": "circuit",
+      "rounds": 1,
+      "items": [
+        {
+          "id": "wrist-shift-oc",
+          "exerciseId": "wrist-shift-oc",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "kimura",
+          "exerciseId": "kimura",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "back-bridge-circles",
+          "exerciseId": "back-bridge-circles",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "hollow-rolls",
+          "exerciseId": "hollow-rolls",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "squat-figure-4-drop",
+          "exerciseId": "squat-figure-4-drop",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "fibula-rotation",
+          "exerciseId": "fibula-rotation",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "advanced-deep-squat-reach",
+          "exerciseId": "advanced-deep-squat-reach",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "sitting-leg-raise",
+          "exerciseId": "sitting-leg-raise",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "advanced-knee-stance-flow",
+          "exerciseId": "advanced-knee-stance-flow",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          },
+          "restAfterSec": 15
+        },
+        {
+          "id": "pike-sit-bend",
+          "exerciseId": "pike-sit-bend",
+          "prescription": {
+            "mode": "time",
+            "target": {
+              "timeSec": {
+                "min": 80,
+                "max": 80
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
